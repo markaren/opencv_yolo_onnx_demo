@@ -1,0 +1,4 @@
+.idea
+cmake-build-*
+/data/*
+!/data/coco.names
